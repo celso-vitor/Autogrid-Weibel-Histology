@@ -1,0 +1,21 @@
+
+Ilustração da grade de Weibel
+
+ - h: altura da grade.
+ - l: largura da grade.
+    
+     * - - - - - - - *
+     |               |
+     |               |
+   h |               |
+     |               |
+     |               |
+     * - - - - - - - *
+             l
+ - Grade com 168 pontos tem-se que h = 12.12*z e l = 12*z,
+   em que, z é o comprimeto das linhas que formam a grade.
+   
+   *** Estudo de caso ***
+   
+   Grade com 168 ponto. 
+   Imagens com h = 1040 pixel e l = 1392 pixel.
